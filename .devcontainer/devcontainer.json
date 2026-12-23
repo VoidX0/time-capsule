@@ -1,6 +1,17 @@
 {
-  "name": "TimeCapsule (Envbuilder)",
+  "name": "TimeCapsule",
   "image": "mcr.microsoft.com/devcontainers/dotnet:2.1-10.0",
+  "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/node:2": {
+      "version": "24",
+      "pnpmVersion": "10"
+    }
+  },
+  "forwardPorts": [
+    3000,
+    8080
+  ],
   "postCreateCommand": "bash .devcontainer/postCreateCommand.sh",
   "postStartCommand": "bash .devcontainer/postStartCommand.sh",
   "customizations": {

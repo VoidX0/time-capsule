@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "tamasfe.even-better-toml",
+    "ms-dotnettools.csdevkit",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "pulkitgangwar.nextjs-snippets",
+    "bradlc.vscode-tailwindcss"
+  ]
+}
